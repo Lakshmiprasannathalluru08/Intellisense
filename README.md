@@ -141,7 +141,7 @@ python -m pytest app/tests -q
 - The question endpoint never returns the correct answer; it is returned only after an answer is submitted.
 ## 🚀 Frontend Deployment
 
-**Live Demo:** [IntelliSense Learning](https://intellisense-learning.vercel.app/login)
+**Live Demo:** [IntelliSense Learning](https://intellisense-learning.vercel.app/)
 
 **Deployment Note:**
 The frontend is successfully deployed on Vercel. Backend integration is currently unavailable due to hosting plan limitations. Therefore, only the frontend interface is accessible in the live demo.
