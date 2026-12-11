@@ -139,3 +139,9 @@ python -m pytest app/tests -q
 - Rotate any key or password that has ever been exposed.
 - Use a JWT secret of at least 32 characters.
 - The question endpoint never returns the correct answer; it is returned only after an answer is submitted.
+## 🚀 Frontend Deployment
+
+**Live Demo:** [IntelliSense Learning](https://intellisense-learning.vercel.app/login)
+
+**Deployment Note:**
+The frontend is successfully deployed on Vercel. Backend integration is currently unavailable due to hosting plan limitations. Therefore, only the frontend interface is accessible in the live demo.
